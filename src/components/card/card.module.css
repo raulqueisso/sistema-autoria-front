@@ -1,0 +1,165 @@
+
+.card {
+  background-color: white;
+  padding: 1.5rem;
+  border-radius: 1.5rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  margin-bottom: 1.5rem;
+}
+
+.pageTitle {
+  font-size: 2.5rem;
+  font-weight: 600;
+}
+
+.pageSubtitle {
+  font-size: 1.3rem;
+  color: var(--secondary-color);
+}
+
+.itemTitle {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--primary-color);
+}
+
+.itemText {
+  font-weight: 300;
+  color: var(--secondary-color);
+}
+
+.lineSeparator {
+  color: var(--stroke-color);
+  background-color: var(--stroke-color);
+  margin-top: 0.8rem;
+  margin-bottom: 1.5rem;
+  height: 2px;
+}
+
+.dateInput {
+  width: 100%;
+  border: 1px solid #ccc;
+  padding: 1rem 0.75rem 0.25rem;
+  border-radius: 0.375rem;
+  color: var(--secondary-color);
+  background: white;
+}
+
+.textInput {
+  width: 100%;
+  border: 1px solid #ccc;
+  padding: 1rem 0.75rem 0.25rem;
+  border-radius: 0.375rem;
+  color: var(--secondary-color);
+  background: white;
+}
+
+.primeTextInput {
+  width: 100%;
+  padding: 1rem 0.75rem 0.25rem;
+}
+
+.primeNumberInput {
+  width: 100%;
+}
+
+.primeNumberInput > :first-child {
+  padding: 1rem 0.75rem 0.25rem;
+}
+
+.checkboxInput {
+  width: 1rem;
+  height: 1rem;
+}
+
+.checkboxInputLabel {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--secondary-color); 
+}
+
+.dateInputLabelGroup {
+  position: relative;
+  display: flex;
+}
+
+.textInputLabelGroup {
+  position: relative;
+  display: flex;
+}
+
+.inputLabel {
+  position: absolute;
+  top: -0.6rem;
+  left: 0.75rem;
+  background-color: white;
+  padding: 0 0.25rem;
+  font-size: 0.9rem;
+  color: var(--secondary-color);
+  z-index: 0;
+}
+
+.primaryButton {
+  background-color: var(--primary-color);
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 0.375rem;
+  transition: background-color 0.2s ease;
+  border: none;
+  cursor: pointer;
+  display: inline-flex;
+  flex-direction: row;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.primaryButton:hover {
+  background-color: var(--accent-color);
+}
+
+.buttonGroup {
+  display: flex;
+  flex-direction: row;
+  gap: 1rem;
+}
+
+.fileInput {
+  width: 100%;
+  border: 1px solid #ccc;
+  padding: 1rem 0.75rem 0.25rem;
+  border-radius: 0.375rem;
+  color: var(--secondary-color);
+  background: white;
+}
+
+.row {
+  display: flex;
+  flex-direction: row;
+  gap: 1.5rem;
+  margin: 1.5rem 0 0 0 !important;
+}
+
+.row > .textInputLabelGroup {
+  width: 100%;
+}
+
+.row > .dateInputLabelGroup {
+  width: 100%;
+}
+
+.inputGroupAppend {
+  display: -ms-flexbox;
+  display: flex;
+  width: 100%;
+}
+
+.textInputLabelGroup > .inputGroupAppend > .textInput {
+  border-top-right-radius: 0;
+  border-bottom-right-radius: 0;
+}
+
+.textInputLabelGroup > .inputGroupAppend > .primaryButton {
+  border-top-left-radius: 0;
+  border-bottom-left-radius: 0;
+}

@@ -1,0 +1,9 @@
+.appContainer {
+    display: flex;
+  }
+  
+  .mainContent {
+    margin-left: 15rem; /* mesma largura do menu lateral */
+    padding: 2rem;
+    flex: 1;
+  }

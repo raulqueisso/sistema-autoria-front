@@ -1,0 +1,60 @@
+.headerContainer {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    width: 15rem; 
+    background-color: var(--primary-color);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    padding: 1.5rem 1rem; 
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+    z-index: 50;
+  }
+  
+  .logoContainer {
+    margin-bottom: 2rem;
+    display: flex;
+    justify-content: center;
+  }
+  
+  .navList {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    flex: 1;
+  }
+
+  .navList li {
+    margin-bottom: 0.5rem; 
+  }
+  
+  .navLink {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.5rem 0.75rem;
+    border-radius: 0.375rem;
+    transition: all 0.2s;
+    color: white;
+    text-decoration: none;
+    font-weight: 300;
+  }
+  
+  .navLink:hover {
+    background-color: var(--accent-color);
+    color: white;
+  }
+  
+  .activeLink {
+    background-color: white;
+    color: var(--primary-color);
+  }
+  
+  .title {
+  font-size: 2rem;
+  font-weight: 600;
+  color:var(--accent-color);
+  line-height: 1.8rem;
+}
